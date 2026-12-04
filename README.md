@@ -48,7 +48,7 @@ To transform raw logs into a reliable user-item interaction matrix without data 
 
 Exploratory analysis (`notebooks/02_eda.ipynb`) revealed three structural properties that directly shaped model design:
 
-![Sparsity and Long-Tail Distribution](images/01_sparsity_and_long_tail.png)
+![Sparsity and Long-Tail Distribution](Images/01_sparsity_and_long_tail.png)
 
 1. **Extreme Matrix Sparsity ($99.9604\%$):**
    Out of $44,065 \times 10,143 = 446,951,295$ possible user-item pairs, only $173,413$ (`0.0396%`) are observed. Dense matrices would consume ~3.6 GB of RAM, motivating Compressed Sparse Row (`scipy.sparse.csr_matrix`) representations.
