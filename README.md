@@ -162,6 +162,9 @@ DSA4060XA-Recommender-Project/
 
 ## 🚀 10. Running Locally & Deploying to Streamlit Cloud
 
+link to streamlit prototype
+https://dsa-4060xa-recommender-project-vq6o5x5gfikejn6wqj8pbm.streamlit.app/
+
 ### Local Setup
 1. **Clone the repository and install dependencies:**
    ```bash
