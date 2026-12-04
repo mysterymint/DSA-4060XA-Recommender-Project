@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+scipy
+requests
+nltk
+scikit-surprise
+tensorflow
