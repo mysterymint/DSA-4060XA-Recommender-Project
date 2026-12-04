@@ -1,4 +1,4 @@
-# DSA-4060XA-Recommender-Project# DSA 4060XA: Real Estate Property Recommender System (Cape Town Airbnb)
+# DSA-4060XA-Recommender-Project: Real Estate Property Recommender System (Cape Town Airbnb)
 
 An end-to-end, reproducible Recommender Systems project built for **DSA 4060XA (Five-Week Individual Project)** under **Project Option #36: Real Estate Property Recommender**. This system addresses **information overload** in short-term accommodation marketplaces by analyzing historical guest review behaviour on Cape Town Airbnb listings to recommend unseen properties tailored to individual preferences.
 
